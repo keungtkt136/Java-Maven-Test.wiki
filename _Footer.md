@@ -5,10 +5,10 @@ This example is designed to run by utilizing maven and selenium webdriver. Execu
 > mvn -DURL=https://twitter.com clean test process-resources
 
 This project requires an installed maven in the running host machine and consist the components:
-•	utilizes TestNG (my preference)
-•	uses Cucumber (twitter handle is used as a sample test)
-•	framework can add other test types (plain TestNG classes) when needed.
-•	uses Surefire plugin
+* •	utilizes TestNG 
+* •	uses Cucumber (twitter handle is used as a sample test)
+* •	framework can add other test types (plain TestNG classes) when needed.
+* •	uses Surefire plugin
 ## Tasks
 1.	Create a pull request from the git of your choice (VSTS Git or GitHub)
 2.	Execute the example via command prompt using the given command from above and ensure it runs smoothly.
