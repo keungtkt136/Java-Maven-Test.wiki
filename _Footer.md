@@ -22,7 +22,7 @@ facilitator (they won't give you the answers though).
     - When I click “Log in”
     - And login as “John” with password “Doe”
     - Then my login should be rejected with an error message
-4. Execute the modified and ensure an error free run
+4. Execute the modified suite and ensure an error free run
 5. Commit the change as though you were working as part of a larger team
 6. Finally push changes back to Git
 7. Create a Pull Request for your changes back to this repository
