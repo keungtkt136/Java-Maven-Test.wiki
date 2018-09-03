@@ -8,6 +8,7 @@ the following:
 - Taking an existing automation  framework and applying it to a new situation
 - Adding BDD / Cucumber test to an existing framework
 - using your experience with Java + Maven + Selenium Webdriver  
+- using good practice approaches to test automation (e.g. code conventions, DAMP/DRY coding, etc)
 
 You should complete the list of tasks below.
 You may confirm requirements or clarify your understanding with you exam
