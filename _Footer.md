@@ -1,22 +1,49 @@
-# Welcome!!
+# Welcome to the Qual IT Practical Exam Part 1 
 
-This example is designed to run by utilizing maven and selenium webdriver. Execution require to run a command prompt with administration right and the maven command required to execute the test is listed: 
+## Exam Part 1 - Brief
 
-> mvn -DURL=https://twitter.com clean test process-resources
+Part 1 of the Practical Exam uses Java/Maven/Selenium to evaluate your ability with
+the following:
 
-This project requires an installed maven in the running host machine and consist the components:
-* 	utilizes TestNG 
-* 	uses Cucumber (twitter handle is used as a sample test)
-* 	framework can add other test types (plain TestNG classes) when needed.
-* 	uses Surefire plugin
-## Tasks
-1.	Create a pull request from the git of your choice (VSTS Git or GitHub)
-2.	Execute the example via command prompt using the given command from above and ensure it runs smoothly.
-3.	Using the example to include the following story
--	Given I am in “ https://at.govt.nz/”
--	When I click “Log in”
--	And login as “John” with password “Doe”
--	Then my login should be rejected with an error message 
-4.	Execute the modified and ensure an error free run
-5.	Commit the change 
-6.	Push changes back to Git.
+- Taking an existing automation  framework and applying it to a new situation
+- Adding BDD / Cucumber test to an existing framework
+- Experience with Java + Maven + Selenium Webdriver  
+ 
+You should complete the list of tasks below.  
+You may confirm requirements or clarify your understanding with you exam
+facilitator (they won't give you the answers though).
+
+##Tasks
+
+1. Fork & clone this repository (please use the supplied GitHub credentials)
+2. Run the framework via command prompt using the supplied command from above and confirm it runs smoothly.
+3. Using this framework, build a smoke test automation suite which includes tests for the following story (only):
+    - Given I am in “ [https://at.govt.nz/” ](https://at.govt.nz/%E2%80%9D)
+    - When I click “Log in”
+    - And login as “John” with password “Doe”
+    - Then my login should be rejected with an error message
+4. Execute the modified and ensure an error free run
+5. Commit the change as though you were working as part of a larger team
+6. Finally push changes back to Git
+7. Create a Pull Request for your changes back to this repository
+
+##About this Framework 
+
+This Cucumber/Selenium Webdriver/Maven framework is designed to be run from within Eclipse or IntelliJ.  Test execution is
+performed from the command prompt using the following maven command:
+* mvn -DURL=[https://twitter.com](https://twitter.com/) clean test process-resources
+
+You can also set up a Eclipse Maven run configuration with the parameters above - it's up to you.  If you want to run the cucumber features within Eclipse you will need to install both the Cucumber and TestNG Plugin from the Eclipse Marketplace.
+
+##Framework pre-requisites 
+
+Don't worry about this if you are taking the exam, the VM supplied will meet these
+
+This project requires the following:
+
+- Eclipse (latest)
+- Eclipse TestNG plugin (if executing via Eclipse)
+- JDK 8+
+- Maven 3.5+
+- Chrome
+- Git client (or use Eclipse built-in GIT integration)
