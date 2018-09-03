@@ -13,7 +13,7 @@ You should complete the list of tasks below. 
 You may confirm requirements or clarify your understanding with you exam
 facilitator (they won't give you the answers though).
 
-##Tasks
+## Tasks
 
 1. Fork & clone this repository (please use the supplied GitHub credentials)
 2. Run the framework via command prompt using the supplied command from above and confirm it runs smoothly.
@@ -27,7 +27,7 @@ facilitator (they won't give you the answers though).
 6. Finally push changes back to Git
 7. Create a Pull Request for your changes back to this repository
 
-##About this Framework 
+## About this Framework 
 
 This Cucumber/Selenium Webdriver/Maven framework is designed to be run from within Eclipse or IntelliJ.  Test execution is
 performed from the command prompt using the following maven command:
@@ -35,7 +35,7 @@ performed from the command prompt using the following maven command:
 
 You can also set up a Eclipse Maven run configuration with the parameters above - it's up to you.  If you want to run the cucumber features within Eclipse you will need to install both the Cucumber and TestNG Plugin from the Eclipse Marketplace.
 
-##Framework pre-requisites 
+## Framework pre-requisites 
 
 Don't worry about this if you are taking the exam, the VM supplied will meet these
 
