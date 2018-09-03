@@ -16,7 +16,7 @@ facilitator (they won't give you the answers though).
 ## Tasks
 
 1. Fork & clone this repository (please use the supplied GitHub credentials)
-2. Run the framework via command prompt using the supplied command from above and confirm it runs smoothly.
+2. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
 3. Using this framework, build a smoke test automation suite which includes tests for the following story (only):
     - Given I am in “ [https://at.govt.nz/” ](https://at.govt.nz/%E2%80%9D)
     - When I click “Log in”
