@@ -40,10 +40,10 @@ You can also set up a Eclipse Maven run configuration with the parameters above 
 ## Framework pre-requisites 
 
 Don't worry about this if you are taking the exam, the VM supplied will meet these
+- for Eclipse use C:\java-photon\eclipse\eclipse.exe
 
 This project requires the following:
-
-- Eclipse (latest)
+- Eclipse (latest) 
 - Eclipse TestNG plugin (if executing via Eclipse)
 - JDK 8+
 - Maven 3.5+
