@@ -1,8 +1,8 @@
-# Welcome to the Qual IT Practical Exam Part 1 
+# Welcome to the Qual IT Practical Exam Session 2 
 
-## Exam Part 1 - Brief
+## Exam Session 2 - Brief
 
-Part 1 of the Practical Exam uses Java/Maven/Selenium to evaluate your ability with
+Session 2 of the Practical Exam uses Java/Maven/Selenium to evaluate your ability with
 the following:
 
 - Taking an existing automation  framework and applying it to a new situation
