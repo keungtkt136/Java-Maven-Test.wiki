@@ -33,7 +33,7 @@ facilitator (they won't give you the answers though).
 
 This Cucumber/Selenium Webdriver/Maven framework is designed to be run from within Eclipse or IntelliJ.  Test execution is
 performed from the command prompt using the following maven command:
-* mvn -DURL=[https://twitter.com](https://twitter.com/) clean test process-resources
+* mvn -DURL=[https://at.govt.nz/](https://at.govt.nz/) clean test process-resources
 
 You can also set up a Eclipse Maven run configuration with the parameters above - it's up to you.  If you want to run the cucumber features within Eclipse you will need to install both the Cucumber and TestNG Plugin from the Eclipse Marketplace.
 
