@@ -19,10 +19,12 @@ facilitator (they won't give you the answers though).
 1. Fork & clone this repository (please use the supplied GitHub credentials)
 2. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
 3. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
-    - Given I am in “ [https://at.govt.nz/” ](https://at.govt.nz/%E2%80%9D)
-    - When I click “Log in”
-    - And login as “John” with password “Doe”
-    - Then my login should be rejected with an error message
+    Given I am in the twitter home page
+    And login as "johndoe310718@yahoo.com" with password "testaccount#1"
+    Then I should land on my personal landing page "John Doe"
+4. Add the following feature after "Then" and create step definitions accordingly. 
+      a. And I verify profile ID "@JohnDoe07901945"
+      b. And I logout from twitter account
 4. Execute the modified suite and ensure an error free run
 5. Ensure that your suite follows a page object pattern
 6. Commit the change as though you were working as part of a larger team
@@ -33,7 +35,7 @@ facilitator (they won't give you the answers though).
 
 This Cucumber/Selenium Webdriver/Maven framework is designed to be run from within Eclipse or IntelliJ.  Test execution is
 performed from the command prompt using the following maven command:
-* mvn -DURL=[https://at.govt.nz/](https://at.govt.nz/) clean test process-resources
+* mvn -DURL=[https://twitter.com/](https://twitter.com/) clean test process-resources
 
 You can also set up a Eclipse Maven run configuration with the parameters above - it's up to you.  If you want to run the cucumber features within Eclipse you will need to install both the Cucumber and TestNG Plugin from the Eclipse Marketplace.
 
