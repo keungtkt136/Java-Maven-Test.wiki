@@ -19,17 +19,21 @@ facilitator (they won't give you the answers though).
 1. Fork & clone this repository (please use the supplied GitHub credentials)
 2. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
 3. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
-    Given I am in the twitter home page
-    And login as "johndoe310718@yahoo.com" with password "testaccount#1"
-    Then I should land on my personal landing page "John Doe"
-4. Add the following feature after "Then" and create step definitions accordingly. 
-      a. And I verify profile ID "@JohnDoe07901945"
-      b. And I logout from twitter account
-4. Execute the modified suite and ensure an error free run
-5. Ensure that your suite follows a page object pattern
-6. Commit the change as though you were working as part of a larger team
-7. Finally push changes back to Git
-8. Create a Pull Request for your changes back to this repository
+    
+      Given I am in the twitter home page
+      And login as "johndoe310718@yahoo.com" with password "testaccount#1"
+      Then I should land on my personal landing page "John Doe"
+
+4. Add the following feature after "Then" and create step definitions accordingly.
+
+    a. And I verify profile ID "@JohnDoe07901945"
+    b. And I logout from twitter account
+
+5. Execute the modified suite and ensure an error free run
+6. Ensure that your suite follows a page object pattern
+7. Commit the change as though you were working as part of a larger team
+8. Finally push changes back to Git
+9. Create a Pull Request for your changes back to this repository
 
 ## About this Framework 
 
