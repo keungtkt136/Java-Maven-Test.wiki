@@ -1,8 +1,8 @@
-# Welcome to the Qual IT Practical Exam Session 2 
+# Welcome to the Qual IT Practical Assessment Session
 
-## Exam Session 2 - Brief
+## Assessment - Brief
 
-Session 2 of the Practical Exam uses Java/Maven/Selenium to evaluate your ability with
+This Session of the Practical Assessment uses Java/Maven/Selenium to evaluate your ability with
 the following:
 
 - Taking an existing automation  framework and applying it to a new situation
@@ -11,46 +11,42 @@ the following:
 - using good practice approaches to test automation (e.g. code conventions, DAMP/DRY coding, etc)
 
 You should complete the list of tasks below.
-You may confirm requirements or clarify your understanding with you exam
-facilitator (they won't give you the answers though).
+You may confirm requirements or clarify your understanding with you facilitator
 
 ## Tasks
 
 1. Fork & clone this repository (please use the supplied GitHub credentials)
 2. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
 3. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
-    
-      * Given I am in the twitter home page
-      * And login as "johndoe310718@yahoo.com" with password "testaccount#1"
-      * Then I should land on my personal landing page "John Doe"
-
-4. Add the following feature after "Then" and create step definitions accordingly.
-
-    *  And I verify profile ID "@JohnDoe07901945"
-    *  And I logout from twitter account
-
-5. Execute the modified suite and ensure an error free run
-6. Ensure that your suite follows a page object pattern
-7. Commit the change as though you were working as part of a larger team
-8. Finally push changes back to Git
-9. Create a Pull Request for your changes back to this repository
+      * Given I am in “https://at.govt.nz/”
+      * When I click “Log in”
+      * And login as “John” with password “Doe”
+      * Then my login should be rejected with an error message
+4. Execute the modified suite and ensure an error free run
+5. Ensure that your suite follows a page object pattern
+6. Commit the change as though you were working as part of a larger team
+7. Finally push changes back to Git
+8. Create a Pull Request for your changes back to this repository
 
 ## About this Framework 
 
 This Cucumber/Selenium Webdriver/Maven framework is designed to be run from within Eclipse or IntelliJ.  Test execution is
 performed from the command prompt using the following maven command:
-* mvn -DURL=[https://twitter.com/](https://twitter.com/) clean test process-resources
+* mvn clean test process-resources
 
-You can also set up a Eclipse Maven run configuration with the parameters above - it's up to you.  If you want to run the cucumber features within Eclipse you will need to install both the Cucumber and TestNG Plugin from the Eclipse Marketplace.
+You can also set up a Eclipse or Intellij Maven run configuration with the parameters above - it's up to you.  If you want to run the cucumber features within Eclipse you will need to install both the Cucumber and TestNG Plugin from the Eclipse Marketplace.
 
 ## Framework pre-requisites 
 
-Don't worry about this if you are taking the exam, the VM supplied will meet these
-- for Eclipse use C:\java-photon\eclipse\eclipse.exe
+Don't worry about this if you are taking the assessment, the VM supplied will meet these
+- for Eclipse use C:\Eclipse\eclipse\eclipse.exe
+- for Intellij use C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2020.2\bin\idea64.exe
 
 This project requires the following:
-- Eclipse (latest) 
+- Eclipse (latest) or 
+- Intellij (latest)
 - Eclipse TestNG plugin (if executing via Eclipse)
+- Intellij TestNG plugin (if executing via Intellij)
 - JDK 8+
 - Maven 3.5+
 - Chrome
