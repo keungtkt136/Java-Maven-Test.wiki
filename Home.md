@@ -19,7 +19,7 @@ You may confirm requirements or clarify your understanding with your facilitator
 2. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
 3. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
       * Given I am in “https://at.govt.nz/”
-      * When I click “Log in”
+      * When I click 'Log in'
       * And login as “John” with password “Doe”
       * Then my login should be rejected with an error message
 4. Execute the modified suite and ensure an error free run
