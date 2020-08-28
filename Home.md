@@ -39,7 +39,7 @@ You can also set up a Eclipse or Intellij Maven run configuration with the param
 ## Framework pre-requisites 
 
 Don't worry about this if you are taking the assessment, the VM supplied will meet these
-- for Eclipse use C:\Eclipse\eclipse\eclipse.exe
+- for Eclipse use C:\eclipse\eclipse.exe
 - for Intellij use C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2020.2\bin\idea64.exe
 
 This project requires the following:
