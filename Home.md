@@ -18,7 +18,7 @@ You may confirm requirements or clarify your understanding with your facilitator
 1. Fork & clone this repository (please use the supplied GitHub credentials)
 2. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
 3. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
-      * Given I am in “https://at.govt.nz/”
+      * Given I am in "https://at.govt.nz/"
       * When I click 'Log in'
       * And login as “John” with password “Doe”
       * Then my login should be rejected with an error message
