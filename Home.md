@@ -11,22 +11,27 @@ the following:
 - using good practice approaches to test automation (e.g. code conventions, DAMP/DRY coding, etc)
 
 You should complete the list of tasks below.
-You may confirm requirements or clarify your understanding with your facilitator
+You may confirm requirements or clarify your understanding with your facilitator.
 
 ## Tasks
 
-1. Fork & clone this repository (please use the supplied GitHub credentials)
-2. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
-3. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
+1. Login to the VM **"DEV-EXAM"**
+2. Create a folder with your name in **"C:\EPP - Assessment 2020"**
+3. Fork & clone this repository (please use the supplied GitHub credentials).
+4. Clone the existing code from GitHub to the folder created in the step above. (But if you choose to work on workspace of your choice, <i><u>**ensure** 
+   </u></i> that you move all your work over to your folder <i>**after**</i> finishing the task)
+5. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
+6. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
       * Given I am in "https://at.govt.nz/"
-      * When I click 'Log in'
+      * When I click 'Log in' 
       * And login as “John” with password “Doe”
       * Then my login should be rejected with an error message
-4. Execute the modified suite and ensure an error free run
-5. Ensure that your suite follows a page object pattern
-6. Commit the change as though you were working as part of a larger team
-7. Finally push changes back to Git
-8. Create a Pull Request for your changes back to this repository
+7. Execute the modified suite and ensure an error free run
+8. Ensure that your suite follows a **page object pattern**
+9. Commit the change as though you were working as part of a larger team
+10. Finally push changes back to Git
+11. Create a Pull Request for your changes back to this repository
+
 
 ## About this Framework 
 
@@ -45,7 +50,7 @@ Don't worry about this if you are taking the assessment, the VM supplied will me
 This project requires the following:
 - Eclipse (latest) or 
 - Intellij (latest)
-- Eclipse TestNG plugin (if executing via Eclipse)
+- Eclipse TestNG plugin (if executing via Eclipse) or
 - Intellij TestNG plugin (if executing via Intellij)
 - JDK 8+
 - Maven 3.5+
