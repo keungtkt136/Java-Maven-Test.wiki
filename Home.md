@@ -21,7 +21,7 @@ You may confirm requirements or clarify your understanding with your facilitator
 4. Clone the existing code from GitHub to the folder created in the step above. (But if you choose to work on workspace of your choice, <i><u>**ensure** 
    </u></i> that you move all your work over to your folder <i>**after**</i> finishing the task)
 5. Run the framework via command prompt and confirm it runs smoothly (mvn command supplied below).
-6. Re-purpose this framework and build a smoke test automation suite which includes just tests for the following story:
+6. <u>_**Re-purpose**_</u> this framework and build a smoke test automation suite which includes just tests for the following story:
       * Given I am in "https://at.govt.nz/"
       * When I click 'Log in' 
       * And login as “John” with password “Doe”
@@ -37,7 +37,7 @@ You may confirm requirements or clarify your understanding with your facilitator
 
 This Cucumber/Selenium Webdriver/Maven framework is designed to be run from within Eclipse or IntelliJ.  Test execution is
 performed from the command prompt using the following maven command:
-* mvn clean test process-resources
+* `mvn clean test process-resources`
 
 You can also set up a Eclipse or Intellij Maven run configuration with the parameters above - it's up to you.  If you want to run the cucumber features within Eclipse you will need to install both the Cucumber and TestNG Plugin from the Eclipse Marketplace.
 
